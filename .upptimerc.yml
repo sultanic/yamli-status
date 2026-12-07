@@ -90,6 +90,15 @@ status-website:
     section.live-status article>div{display:inline;font-size:14px}
     section.live-status article>div+div::before{content:'  \00B7  ';white-space:pre;color:var(--y-faint)}
     section.live-status article h4{margin-bottom:.2rem}
+    main section h1{font-family:var(--y-serif);font-weight:400;font-size:clamp(2.25rem,1.6rem + 2.6vw,3rem);letter-spacing:-.02em;display:flex;align-items:center;gap:.6rem}
+    main section h1 a{color:var(--y-ink);text-decoration:none}
+    .tag{font-family:var(--y-sans);font-size:13px;letter-spacing:0;margin:0}
+    .tag.up,.tag.closed{background:var(--y-success-soft) !important;color:var(--y-success)}
+    .tag.down,.tag.open{background:var(--y-danger-soft) !important;color:var(--y-danger)}
+    .tag.degraded{background:var(--y-warning-soft) !important;color:var(--y-warning)}
+    dl dt{font-weight:500;color:var(--y-muted);font-size:14px}
+    dl dd{font-size:20px;color:var(--y-ink);font-variant-numeric:tabular-nums}
+    canvas{filter:hue-rotate(50deg) saturate(.8)}
 
 i18n:
   liveStatus: Live status
