@@ -1,31 +1,32 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Yamli's status page (status.yamli.app), run by Upptime: GitHub Actions check each site every
+# 5 minutes, open an issue (assigned below, so GitHub emails it) when one is down, and publish the
+# page to GitHub Pages. Docs: https://upptime.js.org/docs/configuration
+owner: sultanic
+repo: yamli-status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Website
+    url: https://yamli.app/
+    maxResponseTime: 5000
+  - name: Accounts and sync
+    url: https://api.yamli.app/healthz
+    maxResponseTime: 5000
+  - name: Dictation
+    url: https://rt.yamli.app/healthz
+    maxResponseTime: 5000
+
+assignees:
+  - sultanic
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.yamli.app
+  logoUrl: https://yamli.app/favicon.svg
+  favicon: https://yamli.app/favicon.ico
+  name: Yamli
+  introTitle: "Yamli status"
+  introMessage: "Whether the Yamli website, accounts and dictation are working, checked every 5 minutes. Questions: [support@yamli.app](mailto:support@yamli.app)"
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    - title: yamli.app
+      href: https://yamli.app/
