@@ -55,7 +55,7 @@ status-website:
     body nav a.logo img,body nav a.logo div{display:none}
     body nav ul{gap:.25rem}
     body nav ul a{color:var(--y-muted);font-size:15px;font-weight:500;padding:.45rem .8rem;border-radius:999px;border:0 !important;text-decoration:none}
-    body nav ul a:hover{color:var(--y-ink);background:var(--y-fill)}
+    body nav ul a:hover{color:var(--y-ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
     body nav ul a[aria-current]{color:var(--y-ink)}
     main>header{text-align:center;margin-bottom:2.5rem}
     main>header h1{font-family:var(--y-serif);font-weight:400;font-size:clamp(2.75rem,1.8rem + 4vw,4rem);line-height:1.05;letter-spacing:-.02em;margin:0 0 .75rem}
